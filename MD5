@@ -1,0 +1,17 @@
+d9d536ce873860fe7abd8b04afa83d46 *DESCRIPTION
+f79791061a358f70f16008a95b599359 *NAMESPACE
+a3876ad9cbdaeffd3db61037bae92b7b *R/RcppExports.R
+3f293340e144a5912f5fb855a0e4b703 *R/hcbeta.R
+62f2f5acadc43ed69064917a8e49e88e *R/hcsvd.R
+f2dc1fcaf3ca92e32e2200e112e0452c *README.md
+7553cf06ce241a9da5924ff8b0399388 *man/bd.approx.Rd
+d4fb6c907584992ec1b3e825383610ca *man/hc.beta.Rd
+b80dde24f9e7086850f6775098451963 *man/hcsvd.Rd
+de0639634a9a2f7cb7ffc165772f7bf2 *man/is.ultrametric.Rd
+36276db47c5030217258b3743c79b52d *src/Makevars
+12b658e0ddc37f717d1f8cadd798f070 *src/Makevars.win
+7607a29674c08471ca335dbd722d4a15 *src/RcppExports.cpp
+a94d19f42e884b5f81d6d8ac9119d364 *src/utils.cpp
+80b7718911f2eacf42525d7583a8e560 *tests/testthat.R
+67914fae18ca57c17b822833b18be48c *tests/testthat/test-beta.R
+5529f790ae51b8eeba9b8b0453a62abf *tests/testthat/test-hcsvd.R
